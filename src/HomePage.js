@@ -458,6 +458,14 @@ export default function HomePage() {
                                    to="/publications">See All ></Nav.Link></div>
 
                     <div className="leftContentInsets">
+                        <div className="pageSubtitle boxhead" style={{color: "black"}}><a
+                            href={"https://scholar.google.com/citations?view_op=view_citation&hl=en&user=kKQG1fIAAAAJ&sortby=pubdate&citation_for_view=kKQG1fIAAAAJ:8dzOF9BpDQoC"}>
+                            (Pre-Print) Traffic Fright: A Survey of Road Scenarios and Their Effects on Autonomous Vehicle Psychological Safety
+                        </a></div>
+                        <div className="pageSubSubtitle"><span
+                            style={{fontWeight: "bold"}}>Benjamin Hardin</span>, Lars Kunze, Keri Grieman, and Marina Jirotka
+                        </div>
+                        <div className="leftContentInsets" style={{fontStyle: "italic"}}>Accepted to HRI 2027. See you in Santa Clara!</div>
                         <div className="pageSubtitle boxhead" style={{color: "black"}}><a>
                             (Pre-Print Book Chapter) Assuring the Trustworthiness of Autonomous Robotic Systems in Challenging Environments
                         </a></div>
@@ -474,16 +482,6 @@ export default function HomePage() {
                             style={{fontWeight: "bold"}}>Benjamin Hardin</span>, Efimia Panagiotaki, Daniele De Martini, and Lars Kunze
                         </div>
                         <div className="leftContentInsets" style={{fontStyle: "italic"}}>Submitted to CHI 2027</div>
-
-                        <div className="pageSubtitle boxhead" style={{color: "black"}}><a
-                            href={"https://scholar.google.com/citations?view_op=view_citation&hl=en&user=kKQG1fIAAAAJ&sortby=pubdate&citation_for_view=kKQG1fIAAAAJ:8dzOF9BpDQoC"}>
-                            (Pre-Print) A Survey of Road Scenarios and Their Effects on Autonomous Vehicle Psychological Safety
-                        </a></div>
-                        <div className="pageSubSubtitle"><span
-                            style={{fontWeight: "bold"}}>Benjamin Hardin</span>, Lars Kunze, Keri Grieman, and Marina Jirotka
-                        </div>
-                        <div className="leftContentInsets" style={{fontStyle: "italic"}}>Submitted to HRI 2027</div>
-
 
                         <div className="pageSubtitle boxhead" style={{color: "black"}}><a
                             href={"https://scholar.google.com/citations?view_op=view_citation&hl=en&user=kKQG1fIAAAAJ&citation_for_view=kKQG1fIAAAAJ:H_jBuBxbQIAC"}>

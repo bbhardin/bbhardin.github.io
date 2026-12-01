@@ -11,6 +11,13 @@ const papers = [
     //     url: ""
     // },
     {
+        title: "(Pre-Print) Traffic Fright: A Survey of Road Scenarios and Their Effects on Autonomous Vehicle Psychological Safety",
+        authors: "<b>Benjamin Hardin</b>, Lars Kunze, Keri Grieman, and Marina Jirotka",
+        conference: "HRI 2027 (Just accepted!)",
+        abstract: "Autonomous Vehicles (AVs) face a diverse range of safety-critical driving scenarios which prompt varying reactions from occupants. Nevertheless, there has not been a comprehensive evaluation of how occupant attitudes and perceptions change based on scenarios since it is generally infeasible for a single study to consider a vast number of scenarios. To this end, this paper presents a survey of the AV studies literature to understand how vehicle occupant psychological safety and its components, such as trust, vary in response to the scenario. The paper also presents a list of publicly available datasets that contain passenger reactions in various scenarios. The paper finds that certain scenarios such as highway lane changes are well studied along with situational trust. Other scenarios such as snowy and rural environments as well as predictability of scenarios are under-explored. The paper offers suggestions for improving the psychological safety coverage of tested AV scenarios.",
+        url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=kKQG1fIAAAAJ&sortby=pubdate&citation_for_view=kKQG1fIAAAAJ:8dzOF9BpDQoC"
+    },
+    {
         title: "(Pre-Print Book Chapter) Assuring the Trustworthiness of Autonomous Robotic Systems in Challenging Environments",
         authors: "Chris Harper, <b>Benjamin Hardin</b>, and Lars Kunze",
         conference: "Comprehensive Robotics for Extreme and Challenging Environments, Elsevier",
@@ -18,11 +25,11 @@ const papers = [
         url: ""
     },
     {
-        title: "(Pre-Print) The Agent Is Not Your Driver: Clarifying the Implied Capabilities of In-Vehicle Anthropomorphic Agents",
+        title: "The Agent Is Not Your Driver: Clarifying the Implied Capabilities of In-Vehicle Anthropomorphic Agents",
         authors: "<b>Benjamin Hardin</b>",
         conference: "AntrhoAssist Workshop, ACM AutomotiveUI 2026",
         abstract: "This position paper considers how the gap between an anthropomorphic agent in an autonomous vehicle and the automated driving system of the vehicle can create psychological risks if the agent inaccurately presents itself as integrated into the driving system. This gap is under-explored both because of the evolving nature of these agents and because of study limitations in Human-Computer Interaction (HCI) research. Nevertheless, this gap may cause the agent to misrepresent itself as more knowledgeable about the car than it is, creating a risk of dependence and, in the worst case, betrayal if the occupant feels that the agent has misled them. This paper proposes a research agenda for future work to understand the psychological risk that exists in the gap between agents and driving systems and to narrow this gap in a manner aligned with safety assurance. As these agents evolve to hold greater capabilities and increased anthropomorphism, future research must investigate risks which may emerge from richer interaction with them. The impact of how an agent presents itself and its knowledge becomes greater.",
-        url: "https://ora.ox.ac.uk/objects/uuid:b746a488-73ed-4c74-9d9a-b6d02c2db4d0"
+        url: "https://arxiv.org/abs/2611.28007"
     },
     {
         title: "(Pre-Print) What Can Eye Gaze Teach Us About Real-World Cycling? Insights From the Oxford RobotCycle Project",
@@ -30,13 +37,6 @@ const papers = [
         conference: "",
         abstract: "Although much is known about the physical danger of cycling situations, less is understood about the perceived danger of cycling. Furthermore, perception of danger may be filtered at a subconscious level and therefore difficult for one to self-report. To this end, these subconscious perceptions can be revealed through physiological metrics such as eye gaze. This paper explores the perceived safety of cycling in Oxford, United Kingdom and explores the ability of wearable eye tracking glasses to produce insights about the differences in perception under different environments and events. This paper finds that eye gaze patterns change between using bike lanes, car lanes and shared bus lanes, representing different cognitive challenges of each lane type. This paper presents that different intersections have significantly different eye gaze patterns which may have implications for cyclist stress. Finally, eye gaze patterns differ in the presence of events such as passes and pedestrians in the road compared to when cycling with no events. This paper draws conclusions on the benefits and limitations of using wearable eye trackers to estimate stress and cyclist workload.",
         url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=kKQG1fIAAAAJ&sortby=pubdate&citation_for_view=kKQG1fIAAAAJ:Zh0EY9V9P6UC"
-    },
-    {
-        title: "(Pre-Print) A Survey of Road Scenarios and Their Effects on Autonomous Vehicle Psychological Safety",
-        authors: "<b>Benjamin Hardin</b>, Lars Kunze, Keri Grieman, and Marina Jirotka",
-        conference: "",
-        abstract: "Autonomous Vehicles (AVs) face a diverse range of safety-critical driving scenarios which prompt varying reactions from occupants. Nevertheless, there has not been a comprehensive evaluation of how occupant attitudes and perceptions change based on scenarios since it is generally infeasible for a single study to consider a vast number of scenarios. To this end, this paper presents a survey of the AV studies literature to understand how vehicle occupant psychological safety and its components, such as trust, vary in response to the scenario. The paper also presents a list of publicly available datasets that contain passenger reactions in various scenarios. The paper finds that certain scenarios such as highway lane changes are well studied along with situational trust. Other scenarios such as snowy and rural environments as well as predictability of scenarios are under-explored. The paper offers suggestions for improving the psychological safety coverage of tested AV scenarios.",
-        url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=kKQG1fIAAAAJ&sortby=pubdate&citation_for_view=kKQG1fIAAAAJ:8dzOF9BpDQoC"
     },
     {
         title: "AV-PsySafe: A risk model and analysis method for the psychological safety of human and autonomous vehicles interaction",
