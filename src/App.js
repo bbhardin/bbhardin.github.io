@@ -37,9 +37,9 @@ function App() {
                 </Switch>
             </Suspense>
             <p style={{paddingBottom: "4rem"}}></p>
-            <div className='bottomElement' style={{paddingTop: "3px", paddingBottom: "3px", paddingLeft: "1rem", color: "black", backgroundColor: "white", fontWeight: "lighter", fontSize: "10pt"}}>
+            <div className='bottomElement' style={{paddingTop: "3px", paddingBottom: "3px", paddingLeft: "1rem", color: "black", backgroundColor: "#F5F5F7", fontWeight: "lighter", fontSize: "10pt"}}>
                 Website built by Ben Hardin, using React + GitHub Pages
-                <a style={{float: "right", paddingRight: "1rem", textDecoration: "none", color: "white" }} href="https://www.linkedin.com/in/benjamin-hardin">My LinkedIn</a>
+                {/*<a style={{float: "right", paddingRight: "1rem", textDecoration: "none", color: "#F5F5F7" }} href="https://www.linkedin.com/in/benjamin-hardin">My LinkedIn</a>*/}
             </div>
         </HashRouter>
       </>
